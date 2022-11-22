@@ -41,7 +41,7 @@
 
 ### Create Cart
 
-* As a logged in user, I want to be able to create my cart
+* As any user, I want to be able to create my cart
  * When I'm on any page ill have access to my cart:
   * I can start my cart by adding a Pie at `/menu/pie`
 
@@ -51,12 +51,12 @@
  * So that I can see what items are in my cart
 
 ### Updating Cart
- * As a logged in user, I can update the quantities of items in my cart
+ * As a any user, I can update the quantities of items in my cart
   * When in my cart I can click 'Edit':
    * This will take my to the Pie builder modal
 
 ### Deleting Cart
- * As a logged in user, I can delete items from my cart
+ * As any user, I can delete items from my cart
   
 ## Pie Builder
 
@@ -74,19 +74,19 @@
     * I can view all specialty pie's.
       * So that I can checkout or save that pie
 * As a logged in user, I want to be able to view a selection of pies and its associated toppings
-  * When I'm on any page I can access my cart or `/customer/profile/:id page:
+  * When I'm on any page I can access my cart:
     * I can view my Pies I've posted
 
 ### Updating Pies
 
-* As a logged in user, I want to be able to edit my Pies by clicking an Edit button associated with the Pie anywhere that Pie appears.
+* As any user, I want to be able to edit my Pies by clicking an Edit button associated with the Pie anywhere that Pie appears.
   * When I'm on any page I can click on my cart:
     * I can click "Edit" to make permanent changes to my Pie I have posted.
       * So that I can fix any errors I make in my Pie.
 
 ### Deleting Pies
 
-* As a logged in user, I want to be able to delete my Pie by clicking a Delete button associated with the Pie anywhere that Pie appears.
-  * When I'm on any page I will have access to my cart, or `/customer/profile/:id` pages:
+* As any user, I want to be able to delete my Pie by clicking a Delete button associated with the Pie anywhere that Pie appears.
+  * When I'm on any page I will have access to my cart:
     * I can click "Delete" to permanently delete a Pie I have posted.
-      
+  
